@@ -1,0 +1,13 @@
+{
+  "name": "think-do",
+  "description": "Split planning (Opus) from execution (Sonnet) to save 60-70% on AI costs while maintaining architectural quality",
+  "version": "1.0.0",
+  "author": {
+    "name": "Niranjan Akella",
+    "email": "niranjanakella@outlook.com"
+  },
+  "homepage": "https://github.com/niranjanakella/think-do",
+  "repository": "https://github.com/niranjanakella/think-do",
+  "license": "MIT",
+  "keywords": ["skills", "workflow", "opus", "sonnet", "cost-optimization", "planning", "execution", "model-routing", "think-do"]
+}

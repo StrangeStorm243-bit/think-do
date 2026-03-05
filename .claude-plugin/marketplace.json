@@ -1,0 +1,20 @@
+{
+  "name": "think-do",
+  "description": "Plugin marketplace for think-do: Opus plans, Sonnet executes",
+  "owner": {
+    "name": "Niranjan Akella",
+    "email": "niranjanakella@outlook.com"
+  },
+  "plugins": [
+    {
+      "name": "think-do",
+      "description": "Split planning (Opus) from execution (Sonnet) to save 60-70% on AI costs while maintaining architectural quality",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "Niranjan Akella",
+        "email": "niranjanakella@outlook.com"
+      }
+    }
+  ]
+}

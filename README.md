@@ -16,7 +16,7 @@ think (Opus) --> plan file --> do (Sonnet) --> code --> think (Opus reviews)
 
 ```bash
 # Add the marketplace
-/plugin marketplace add niranjanakella/think-do
+/plugin marketplace add StrangeStorm243-bit/think-do
 
 # Install the plugin
 /plugin install think-do@think-do
@@ -25,7 +25,7 @@ think (Opus) --> plan file --> do (Sonnet) --> code --> think (Opus reviews)
 ### Manual install
 
 ```bash
-git clone https://github.com/niranjanakella/think-do.git ~/.claude/plugins/cache/think-do/think-do/1.0.0
+git clone https://github.com/StrangeStorm243-bit/think-do.git ~/.claude/plugins/cache/think-do/think-do/1.0.0
 ```
 
 ## Usage
